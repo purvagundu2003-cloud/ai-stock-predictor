@@ -14,7 +14,7 @@ An AI chatbot that answers stock questions in simple language using live market 
 ## Tech Stack
 - Cloudflare Workers and KV
 - Groq LLM (gpt-oss-120b, fallback gpt-oss-20b) with tool calling
-- Twelve Data, Finnhub, Yahoo Finance and Marketaux (Alpha Vantage for test news)
+- Twelve Data, Finnhub, Yahoo Finance and Marketaux 
 - TradingView chart widget, HTML, CSS and JavaScript
 
 ## Setup
